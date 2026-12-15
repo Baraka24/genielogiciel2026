@@ -1,0 +1,9 @@
+{
+  "name": "genielogiciel2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Présentation de Cypht pour un cours de génie logiciel",
+  "scripts": {
+    "start": "python3 -m http.server 4173"
+  }
+}
